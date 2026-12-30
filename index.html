@@ -15,7 +15,7 @@
         content="LLM post-training (SFT, DPO, GRPO/Dr.GRPO), verifiable RLVR, PyTorch FSDP, vLLM/Ray evaluation, probabilistic modeling, and production agents.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=20261229b">
+    <link rel="stylesheet" href="styles.css?v=20261230">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
@@ -42,7 +42,7 @@
             <section id="hero">
                 <h1 class="hero-title">Derek Leung</h1>
                 <p class="hero-meta">
-                    Machine Learning Engineer II at Zonda &middot; United Kingdom
+                    Machine Learning Engineer II at Zonda | United Kingdom
                 </p>
                 <p class="hero-bio">
                     Machine Learning Engineer with 4+ years of industry experience focused on LLM post-training (SFT,
@@ -52,7 +52,7 @@
                 </p>
                 <div class="hero-links">
                     <a href="https://github.com/cwleung" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <span>&middot;</span>
+                    <span>|</span>
                     <a href="https://www.linkedin.com/in/cw-leung/" target="_blank"
                         rel="noopener noreferrer">LinkedIn</a>
                 </div>
@@ -65,11 +65,11 @@
                 <article class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title">Machine Learning Engineer II, Zonda (a CoStar Group company)</h3>
-                        <span class="entry-date">Oct 2025 – Present</span>
+                        <span class="entry-date">Oct 2025 - Present</span>
                     </div>
                     <div class="entry-sub">Glasgow, United Kingdom (Remote)</div>
-                    <div class="entry-stack">Python · DeepAgents · LangGraph · DSPy (GEPA) · Weaviate · Langfuse · AWS ·
-                        Kubernetes · Terraform</div>
+                    <div class="entry-stack">Python, DeepAgents, LangGraph, DSPy (GEPA), Weaviate, Langfuse, AWS,
+                        Kubernetes, Terraform</div>
                     <ul class="entry-list">
                         <li>Designed deterministic <strong>verifiers, RLVR reward functions</strong>, and structured
                             eval harnesses for BI generation and ran <strong>DSPy (GEPA)</strong> prompt optimization.
@@ -84,37 +84,59 @@
                     </ul>
                 </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Data and Software Engineer (Data Scientist), Xerini Limited</h3>
-                    <span class="entry-date">Jun 2022 – Oct 2025</span>
-                </div>
-                <div class="entry-sub">Greater London, England, United Kingdom</div>
-                <p class="entry-desc">
-                    Sole ML engineer, owning technical decisions and delivering end-to-end ML solutions to production in collaboration with frontend developers and business stakeholders across multiple departments. Participated in sprint planning and technical discussions to keep delivery aligned with business objectives.
-                </p>
-                <div class="entry-stack">PyTorch · QLoRA / DPO · TensorFlow · NumPy · Pandas · Python · Kotlin · React.js · MongoDB · Docker Compose · Azure</div>
-                <ul class="entry-list">
-                    <li><strong>Symptom Classification (Clinical LLM Post-Training):</strong> Fine-tuned <strong>Llama 2 7B</strong> locally via <strong>QLoRA SFT</strong> on ~800 clinician-annotated maternity excerpts (keeping patient data in-house; note-disjoint <strong>91% precision</strong>, 93.8% acc) and <strong>DPO</strong> (1.9k pairs), cutting calibration error (<strong>ECE</strong>) by <strong>90%</strong> (<strong>0.258 &rarr; 0.025</strong>) while preserving accuracy; deployed on-premise via Docker.</li>
-                    <li><strong>Agentic Document Retrieval System:</strong> Designed and built a native multi-modal ReAct-style agentic <strong>RAG</strong> chatbot (implemented without LangChain) over 20,000+ documents (including images), with DataFrame analytics and fine-tuned BERT attribute extraction.</li>
-                    <li><strong>Knowledge Graph + LLM Tender Analysis:</strong> Created a Knowledge Graph and LLM pipeline for automated tender analysis and decision support.</li>
-                    <li><strong>3D Defect Classification (showcase prototype):</strong> Fine-tuned <strong>InceptionNet</strong> for real-time 3D defect classification via Docker Compose, achieving <strong>&gt;90% recall</strong> on manufacturing QC data.</li>
-                    <li><strong>Job Search Relevancy:</strong> Led end-to-end development of a real-time <strong>GRU</strong> text-classification and NLP service (TensorFlow + Docker, A/B tested) to improve job search relevancy for a UK nonprofit.</li>
-                    <li><strong>Cargo Optimization:</strong> Optimized logistics operations with constrained <strong>Genetic Algorithms</strong>, achieving <strong>99%</strong> cargo placement efficiency meeting loading constraints.</li>
-                </ul>
-            </article>
+                <article class="entry">
+                    <div class="entry-head">
+                        <h3 class="entry-title">Data and Software Engineer (Data Scientist), Xerini Limited</h3>
+                        <span class="entry-date">Jun 2022 - Oct 2025</span>
+                    </div>
+                    <div class="entry-sub">Greater London, England, United Kingdom</div>
+                    <p class="entry-desc">
+                        Sole ML engineer, owning technical decisions and delivering end-to-end ML solutions to
+                        production in collaboration with frontend developers and business stakeholders across multiple
+                        departments. Participated in sprint planning and technical discussions to keep delivery aligned
+                        with business objectives.
+                    </p>
+                    <div class="entry-stack">PyTorch, QLoRA / DPO, TensorFlow, NumPy, Pandas, Python, Kotlin,
+                        React.js, MongoDB, Docker Compose, Azure</div>
+                    <ul class="entry-list">
+                        <li><strong>Symptom Classification (Clinical LLM Post-Training):</strong> Fine-tuned
+                            <strong>Llama 2 7B</strong> locally via <strong>QLoRA SFT</strong> on approx. 800
+                            clinician-annotated maternity excerpts (keeping patient data in-house; note-disjoint
+                            <strong>91% precision</strong>, 93.8% acc) and <strong>DPO</strong> (1.9k pairs), cutting
+                            calibration error (<strong>ECE</strong>) by <strong>90%</strong> (<strong>0.258 to 0.025</strong>) while preserving accuracy; deployed on-premise via Docker.
+                        </li>
+                        <li><strong>Agentic Document Retrieval System:</strong> Designed and built a native multi-modal
+                            ReAct-style agentic <strong>RAG</strong> chatbot (implemented without LangChain) over
+                            20,000+ documents (including images), with DataFrame analytics and fine-tuned BERT attribute
+                            extraction.</li>
+                        <li><strong>Knowledge Graph + LLM Tender Analysis:</strong> Created a Knowledge Graph and LLM
+                            pipeline for automated tender analysis and decision support.</li>
+                        <li><strong>3D Defect Classification (showcase prototype):</strong> Fine-tuned
+                            <strong>InceptionNet</strong> for real-time 3D defect classification via Docker Compose,
+                            achieving <strong>&gt;90% recall</strong> on manufacturing QC data.
+                        </li>
+                        <li><strong>Job Search Relevancy:</strong> Led end-to-end development of a real-time
+                            <strong>GRU</strong> text-classification and NLP service (TensorFlow + Docker, A/B tested)
+                            to improve job search relevancy for a UK nonprofit.
+                        </li>
+                        <li><strong>Cargo Optimization:</strong> Optimized logistics operations with constrained
+                            <strong>Genetic Algorithms</strong>, achieving <strong>99%</strong> cargo placement
+                            efficiency meeting loading constraints.
+                        </li>
+                    </ul>
+                </article>
 
                 <article class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title">Front-office Developer, iAsia Online Systems Limited</h3>
-                        <span class="entry-date">Jul 2017 – May 2018</span>
+                        <span class="entry-date">Jul 2017 - May 2018</span>
                     </div>
                     <div class="entry-sub">Hong Kong</div>
                     <p class="entry-desc">
                         Worked in a 10-person cross-functional front-office team responsible for designing,
                         implementing, and maintaining a comprehensive stock trading platform used by 100+ client firms.
                     </p>
-                    <div class="entry-stack">Java · C# · Spring · Node.js · SQL</div>
+                    <div class="entry-stack">Java, C#, Spring, Node.js, SQL</div>
                     <ul class="entry-list">
                         <li>Designed auditing SQL procedures and updated account and trade-order schemas to meet new
                             regulatory and business requirements.</li>
@@ -134,10 +156,10 @@
                                 rel="noopener noreferrer">Gemma 4 Agentic Post-Training &amp; 2-GPU FSDP</a></h3>
                         <span class="entry-date">Dec 2026</span>
                     </div>
-                    <div class="entry-stack">PyTorch · PyTorch FSDP · QLoRA · GRPO / Dr.GRPO + DAPO · EvalPlus ·
+                    <div class="entry-stack">PyTorch, PyTorch FSDP, QLoRA, GRPO / Dr.GRPO + DAPO, EvalPlus,
                         LangChain DeepAgents</div>
                     <ul class="entry-list">
-                        <li>Fine-tuned Gemma 4 E4B (QLoRA SFT &rarr; GRPO), raising unseen <strong>MBPP+ pass@1 from
+                        <li>Fine-tuned Gemma 4 E4B (QLoRA SFT and GRPO), raising unseen <strong>MBPP+ pass@1 from
                                 44.5% to 52.5%</strong> (n=200, exact McNemar p=0.040, 512-tok cap) with <strong>86.5%
                                 fewer tokens</strong>.</li>
                         <li>Audited 4,034 SWE traces and masked <strong>66.3%</strong> leaked tool-response tokens
@@ -145,9 +167,9 @@
                             <strong>+36%</strong> late entropy (KL &lt; 0.10) via <strong>Dr.GRPO + DAPO
                                 Clip-Higher</strong>.
                         </li>
-                        <li>Scaled 12k-context NF4 QLoRA across 2&times;15 GB GPUs via <strong>PyTorch FSDP</strong>
+                        <li>Scaled 12k-context NF4 QLoRA across 2x15 GB GPUs via <strong>PyTorch FSDP</strong>
                             (<code>FULL_SHARD</code>), PLE CPU offload, and chunked SDPA/CE, cutting resident weights
-                            <strong>8.7 &rarr; 1.7 GiB/GPU</strong> for <strong>1.93&times; throughput</strong> vs.
+                            <strong>8.7 to 1.7 GiB/GPU</strong> for <strong>1.93x throughput</strong> vs.
                             2-GPU pipeline.
                         </li>
                         <li>Built a pure-stdlib OpenAI-compatible tool-calling HTTP bridge integrating the 140 MB LoRA
@@ -156,35 +178,35 @@
                     </ul>
                     <div class="entry-links">
                         <a href="https://github.com/cwleung/gemma-post-training" target="_blank"
-                            rel="noopener noreferrer">GitHub ↗</a>
-                        &middot;
+                            rel="noopener noreferrer">GitHub</a>
+                        |
                         <a href="https://cwleung.github.io/gemma-post-training/" target="_blank"
-                            rel="noopener noreferrer">Technical Report ↗</a>
+                            rel="noopener noreferrer">Technical Report</a>
                     </div>
                 </article>
 
                 <article class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title"><a href="https://github.com/cwleung/verl-rlvr-systems" target="_blank"
-                                rel="noopener noreferrer">RLVR Pipeline, Ray Verifier &amp; vLLM&ndash;Trainer Parity
+                                rel="noopener noreferrer">RLVR Pipeline, Ray Verifier &amp; vLLM-Trainer Parity
                                 Diagnostics</a></h3>
                         <span class="entry-date">Dec 2026</span>
                     </div>
-                    <div class="entry-stack">vLLM 0.36 · Ray · PyTorch · EvalPlus (n=542) · AST Decontamination</div>
+                    <div class="entry-stack">vLLM 0.36, Ray, PyTorch, EvalPlus (n=542), AST Decontamination</div>
                     <ul class="entry-list">
-                        <li>Built AST+8-gram zero-leakage deduplication (12k KodCode tasks), 8&times; difficulty
+                        <li>Built AST+8-gram zero-leakage deduplication (12k KodCode tasks), 8x difficulty
                             filtering (3.6k tasks; removed <strong>48.4%</strong> zero-std prompts), a
-                            <strong>Ray</strong> verifier (<strong>5.46&times;</strong> speedup, 100% verdict parity),
+                            <strong>Ray</strong> verifier (<strong>5.46x</strong> speedup, 100% verdict parity),
                             and length bucketing (<strong>-66.5%</strong> straggler bubble).
                         </li>
                         <li>Audited BF16 <strong>vLLM (CUDA Graph/Eager) vs. PyTorch Actor (BF16/FP32)</strong>
                             log-probs on Qwen2.5-1.5B (6.4k tokens), uncovering <strong>22.8% max IS drift</strong>
-                            (<strong>44.0%</strong> CUDA Graph vs. Eager) despite 10<sup>&minus;6</sup> median error.
+                            (<strong>44.0%</strong> CUDA Graph vs. Eager) despite 1e-6 median error.
                         </li>
                     </ul>
                     <div class="entry-links">
                         <a href="https://github.com/cwleung/verl-rlvr-systems" target="_blank"
-                            rel="noopener noreferrer">GitHub ↗</a>
+                            rel="noopener noreferrer">GitHub</a>
                     </div>
                 </article>
 
@@ -193,7 +215,7 @@
                         <h3 class="entry-title">RLVR Fine-Tuning for JSON-Patch Chart Editing</h3>
                         <span class="entry-date">Nov 2026</span>
                     </div>
-                    <div class="entry-stack">PyTorch · GRPO · LoRA · Deterministic Verifiers</div>
+                    <div class="entry-stack">PyTorch, GRPO, LoRA, Deterministic Verifiers</div>
                     <ul class="entry-list">
                         <li>Trained <strong>Qwen2.5-1.5B-Instruct</strong> with <strong>GRPO</strong> against a
                             deterministic JSON-Patch verifier across 840 seen, unseen-template, and abstention tasks,
@@ -209,9 +231,9 @@
                     <div class="entry-head">
                         <h3 class="entry-title"><a href="https://github.com/cwleung/pml" target="_blank"
                                 rel="noopener noreferrer">Probabilistic ML Framework</a></h3>
-                        <span class="entry-date">Mar 2024 – Present</span>
+                        <span class="entry-date">Mar 2024 - Present</span>
                     </div>
-                    <div class="entry-stack">NumPy · PyTorch</div>
+                    <div class="entry-stack">NumPy, PyTorch</div>
                     <ul class="entry-list">
                         <li>Implemented Naive Bayes, Bayesian Linear Regression, Gaussian Process, Bayesian
                             Optimization, and ADVI (Automatic Differentiation Variational Inference) from first
@@ -225,7 +247,7 @@
                                 rel="noopener noreferrer">Kaggle Benchmarks &amp; Competitions</a></h3>
                         <span class="entry-date">Ongoing</span>
                     </div>
-                    <div class="entry-stack">PyTorch · Statistical &amp; Bayesian Pipelines</div>
+                    <div class="entry-stack">PyTorch, Statistical &amp; Bayesian Pipelines</div>
                     <ul class="entry-list">
                         <li>Time-series forecasting, image classification, NLP, Bayesian tabular modeling, and Gaussian
                             Process pipelines.</li>
@@ -237,9 +259,9 @@
                         <h3 class="entry-title">Correlated Topic Model with Transformer Embedding (TECTM)</h3>
                         <span class="entry-date">2022</span>
                     </div>
-                    <div class="entry-stack">PyTorch · Pyro</div>
+                    <div class="entry-stack">PyTorch, Pyro</div>
                     <ul class="entry-list">
-                        <li>Evaluated on 20,000+ documents, achieving ~5% higher topic coherence than ETM on 20
+                        <li>Evaluated on 20,000+ documents, achieving approx. 5% higher topic coherence than ETM on 20
                             Newsgroups (<strong>0.200 vs. 0.191</strong>, k=20).</li>
                     </ul>
                 </article>
@@ -249,7 +271,7 @@
                         <h3 class="entry-title">Dynamic Topic Modeling with GPLVM</h3>
                         <span class="entry-date">2022</span>
                     </div>
-                    <div class="entry-stack">PyTorch · GPyTorch</div>
+                    <div class="entry-stack">PyTorch, GPyTorch</div>
                     <ul class="entry-list">
                         <li>Custom temporal-spatial GPLVM kernels across 100-year document spans; outperformed D-ETM in
                             coherence on UN Debates (<strong>0.092 vs. 0.076</strong>) and NeurIPS (<strong>0.136 vs.
@@ -265,10 +287,10 @@
                 <div class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title">The University of Tokyo</h3>
-                        <span class="entry-date">Apr 2020 – Mar 2022</span>
+                        <span class="entry-date">Apr 2020 - Mar 2022</span>
                     </div>
                     <div class="entry-sub">Master of Information Science and Technology in Computer Science (GPA
-                        3.94/4.0) &middot; School of Information Science and Technology &middot; Tokyo, Japan</div>
+                        3.94/4.0) | School of Information Science and Technology | Tokyo, Japan</div>
                     <p class="entry-desc">Thesis: <em>Correlated Topic Model with Transformer Embeddings</em>
                         (Supervised by Dr. Akihiko Takano)</p>
                 </div>
@@ -276,10 +298,10 @@
                 <div class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title">Hong Kong Metropolitan University</h3>
-                        <span class="entry-date">Sep 2015 – Jul 2017</span>
+                        <span class="entry-date">Sep 2015 - Jul 2017</span>
                     </div>
-                    <div class="entry-sub">B.S. (Hon) in Internet Technology, Second Class Upper Honors &middot;
-                        Department of Technology &middot; Hong Kong</div>
+                    <div class="entry-sub">B.S. (Hon) in Internet Technology, Second Class Upper Honors |
+                        Department of Technology | Hong Kong</div>
                     <p class="entry-desc">Thesis: <em>Improving Multi-objective Ant Colony Optimization with Local
                             Search</em> (Supervised by Dr. Vanessa Ng)</p>
                 </div>
@@ -287,10 +309,10 @@
                 <div class="entry">
                     <div class="entry-head">
                         <h3 class="entry-title">Community College of City University</h3>
-                        <span class="entry-date">Sep 2013 – Jul 2015</span>
+                        <span class="entry-date">Sep 2013 - Jul 2015</span>
                     </div>
-                    <div class="entry-sub">A.S. in Networking and System Administration &middot; Division of Applied
-                        Science and Technology &middot; Hong Kong</div>
+                    <div class="entry-sub">A.S. in Networking and System Administration | Division of Applied
+                        Science and Technology | Hong Kong</div>
                 </div>
             </section>
 
@@ -300,31 +322,31 @@
                 <ul class="plain-list">
                     <li>
                         <strong>Combining Two-Phase Local Search with Multi-objective Ant Colony Optimization</strong>
-                        <span class="pub-meta"><strong>C.-W. Leung</strong>, S.-C. Ng, Andrew K. Lui &middot; <em>ICONIP
-                                2018 (International Conference on Neural Information Processing)</em> &middot; <a
+                        <span class="pub-meta"><strong>C.-W. Leung</strong>, S.-C. Ng, Andrew K. Lui | <em>ICONIP
+                                2018 (International Conference on Neural Information Processing)</em> | <a
                                 href="https://link.springer.com/chapter/10.1007/978-3-030-04179-3_50" target="_blank"
-                                rel="noopener noreferrer">Springer DOI ↗</a></span>
+                                rel="noopener noreferrer">Springer DOI</a></span>
                     </li>
                     <li>
                         <strong>Correlated Topic Model with Transformer Embeddings</strong>
-                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa &middot;
-                            Master&rsquo;s Thesis, The University of Tokyo, 2022 &middot; <a
+                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa |
+                            Master's Thesis, The University of Tokyo, 2022 | <a
                                 href="https://drive.google.com/file/d/1RsSbOdjHszjITEGwOYC4jG5VNaAv7QwZ/view?usp=drive_link"
-                                target="_blank" rel="noopener noreferrer">View Thesis ↗</a></span>
+                                target="_blank" rel="noopener noreferrer">View Thesis</a></span>
                     </li>
                     <li>
                         <strong>Topic Model on Learning Inter and Intra Topic Structure</strong>
-                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa &middot;
-                            Preprint, 2022 &middot; <a
+                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa |
+                            Preprint, 2022 | <a
                                 href="https://drive.google.com/file/d/1sJVp_e2T59oNLUBZ8ufzaIaUBVyVv4qf/view?usp=drive_link"
-                                target="_blank" rel="noopener noreferrer">View Paper ↗</a></span>
+                                target="_blank" rel="noopener noreferrer">View Paper</a></span>
                     </li>
                     <li>
                         <strong>Dynamic Topic Modeling via Gaussian Process Latent Variable Process</strong>
-                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa &middot;
-                            Preprint, 2022 &middot; <a
+                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa |
+                            Preprint, 2022 | <a
                                 href="https://drive.google.com/file/d/1iDyQNNYprh7Q_dBmeMMAKXU1dilBwiAv/view?usp=drive_link"
-                                target="_blank" rel="noopener noreferrer">View Paper ↗</a></span>
+                                target="_blank" rel="noopener noreferrer">View Paper</a></span>
                     </li>
                 </ul>
             </section>
@@ -366,7 +388,7 @@
                 <ul class="plain-list">
                     <li><strong>Champion, Final Year Project Competition</strong>, IEEE (Hong Kong) Computational
                         Intelligence Chapter (2017)</li>
-                    <li><strong>Dean&rsquo;s List, 2016 Autumn Term</strong>, Hong Kong Metropolitan University (2016)
+                    <li><strong>Dean's List, 2016 Autumn Term</strong>, Hong Kong Metropolitan University (2016)
                     </li>
                     <li><strong>Best Benefit and Impact Award</strong>, Cyberport mYouth Mobile App Code Jam Competition
                         (2016)</li>
