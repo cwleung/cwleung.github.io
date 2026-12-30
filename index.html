@@ -67,7 +67,7 @@
                         <h3 class="entry-title">Machine Learning Engineer II, Zonda (a CoStar Group company)</h3>
                         <span class="entry-date">Oct 2025 - Present</span>
                     </div>
-                    <div class="entry-sub">Glasgow, United Kingdom (Remote)</div>
+                    <div class="entry-sub">London, United Kingdom</div>
                     <div class="entry-stack">Python, DeepAgents, LangGraph, DSPy (GEPA), Weaviate, Langfuse, AWS,
                         Kubernetes, Terraform</div>
                     <ul class="entry-list">
@@ -100,23 +100,23 @@
                         React.js, MongoDB, Docker Compose, Azure</div>
                     <ul class="entry-list">
                         <li><strong>Symptom Classification (Clinical LLM Post-Training):</strong> Fine-tuned
-                            <strong>Llama 2 7B</strong> locally via <strong>QLoRA SFT</strong> on approx. 800
+                            <strong>Llama 2 7B</strong> locally via <strong>QLoRA SFT</strong> on ~800
                             clinician-annotated maternity excerpts (keeping patient data in-house; note-disjoint
-                            <strong>91% precision</strong>, 93.8% acc) and <strong>DPO</strong> (1.9k pairs), cutting
-                            calibration error (<strong>ECE</strong>) by <strong>90%</strong> (<strong>0.258 to 0.025</strong>) while preserving accuracy; deployed on-premise via Docker.
+                            <strong>91% precision</strong>, 93.8% accuracy) and <strong>DPO</strong> (~2,000 pairs), cutting
+                            calibration error (<strong>ECE</strong>) by <strong>90%</strong> (<strong>0.258 to 0.025</strong>) while preserving accuracy; deployed on-premises via Docker.
                         </li>
                         <li><strong>Agentic Document Retrieval System:</strong> Designed and built a native multi-modal
                             ReAct-style agentic <strong>RAG</strong> chatbot (implemented without LangChain) over
                             20,000+ documents (including images), with DataFrame analytics and fine-tuned BERT attribute
                             extraction.</li>
-                        <li><strong>Knowledge Graph + LLM Tender Analysis:</strong> Created a Knowledge Graph and LLM
+                        <li><strong>Knowledge Graph and LLM Tender Analysis:</strong> Created a Knowledge Graph and LLM
                             pipeline for automated tender analysis and decision support.</li>
                         <li><strong>3D Defect Classification (showcase prototype):</strong> Fine-tuned
                             <strong>InceptionNet</strong> for real-time 3D defect classification via Docker Compose,
                             achieving <strong>&gt;90% recall</strong> on manufacturing QC data.
                         </li>
                         <li><strong>Job Search Relevancy:</strong> Led end-to-end development of a real-time
-                            <strong>GRU</strong> text-classification and NLP service (TensorFlow + Docker, A/B tested)
+                            <strong>GRU</strong> text-classification and NLP service (TensorFlow and Docker, A/B tested)
                             to improve job search relevancy for a UK nonprofit.
                         </li>
                         <li><strong>Cargo Optimization:</strong> Optimized logistics operations with constrained
@@ -156,15 +156,15 @@
                                 rel="noopener noreferrer">Gemma 4 Agentic Post-Training &amp; 2-GPU FSDP</a></h3>
                         <span class="entry-date">Dec 2026</span>
                     </div>
-                    <div class="entry-stack">PyTorch, PyTorch FSDP, QLoRA, GRPO / Dr.GRPO + DAPO, EvalPlus,
+                    <div class="entry-stack">PyTorch, PyTorch FSDP, QLoRA, GRPO / Dr.GRPO / DAPO, EvalPlus,
                         LangChain DeepAgents</div>
                     <ul class="entry-list">
                         <li>Fine-tuned Gemma 4 E4B (QLoRA SFT and GRPO), raising unseen <strong>MBPP+ pass@1 from
-                                44.5% to 52.5%</strong> (n=200, exact McNemar p=0.040, 512-tok cap) with <strong>86.5%
+                                44.5% to 52.5%</strong> (n=200, 512-tok cap) with <strong>86.5%
                                 fewer tokens</strong>.</li>
-                        <li>Audited 4,034 SWE traces and masked <strong>66.3%</strong> leaked tool-response tokens
+                        <li>Audited ~4,000 SWE traces and masked <strong>66.3%</strong> leaked tool-response tokens
                             across 240 repo-disjoint trajectories (<strong>-60.6%</strong> val loss); preserved
-                            <strong>+36%</strong> late entropy (KL &lt; 0.10) via <strong>Dr.GRPO + DAPO
+                            <strong>36% higher</strong> late entropy (KL &lt; 0.10) via <strong>Dr.GRPO and DAPO
                                 Clip-Higher</strong>.
                         </li>
                         <li>Scaled 12k-context NF4 QLoRA across 2x15 GB GPUs via <strong>PyTorch FSDP</strong>
@@ -172,9 +172,9 @@
                             <strong>8.7 to 1.7 GiB/GPU</strong> for <strong>1.93x throughput</strong> vs.
                             2-GPU pipeline.
                         </li>
-                        <li>Built a pure-stdlib OpenAI-compatible tool-calling HTTP bridge integrating the 140 MB LoRA
-                            adapter into <strong>LangChain DeepAgents</strong> with zero harness changes (120/120 CI
-                            tests passing).</li>
+                        <li>Built a pure-stdlib OpenAI-compatible tool-calling HTTP bridge serving the 140 MB PEFT LoRA
+                            adapter (PyTorch/Transformers) to <strong>LangChain DeepAgents</strong> with zero harness
+                            changes (120/120 CI tests passing).</li>
                     </ul>
                     <div class="entry-links">
                         <a href="https://github.com/cwleung/gemma-post-training" target="_blank"
@@ -194,7 +194,7 @@
                     </div>
                     <div class="entry-stack">vLLM 0.36, Ray, PyTorch, EvalPlus (n=542), AST Decontamination</div>
                     <ul class="entry-list">
-                        <li>Built AST+8-gram zero-leakage deduplication (12k KodCode tasks), 8x difficulty
+                        <li>Built AST and 8-gram zero-leakage deduplication (12k KodCode tasks), 8x difficulty
                             filtering (3.6k tasks; removed <strong>48.4%</strong> zero-std prompts), a
                             <strong>Ray</strong> verifier (<strong>5.46x</strong> speedup, 100% verdict parity),
                             and length bucketing (<strong>-66.5%</strong> straggler bubble).
@@ -208,21 +208,6 @@
                         <a href="https://github.com/cwleung/verl-rlvr-systems" target="_blank"
                             rel="noopener noreferrer">GitHub</a>
                     </div>
-                </article>
-
-                <article class="entry">
-                    <div class="entry-head">
-                        <h3 class="entry-title">RLVR Fine-Tuning for JSON-Patch Chart Editing</h3>
-                        <span class="entry-date">Nov 2026</span>
-                    </div>
-                    <div class="entry-stack">PyTorch, GRPO, LoRA, Deterministic Verifiers</div>
-                    <ul class="entry-list">
-                        <li>Trained <strong>Qwen2.5-1.5B-Instruct</strong> with <strong>GRPO</strong> against a
-                            deterministic JSON-Patch verifier across 840 seen, unseen-template, and abstention tasks,
-                            raising unseen-template <strong>pass@1 from 39.3% to 94.0%</strong> (n=84).</li>
-                        <li>Designed gated verifiable rewards outperforming additive shaping by <strong>+9.5pp</strong>
-                            and cutting reward hacking from <strong>8.3% to 3.3%</strong>.</li>
-                    </ul>
                 </article>
 
                 <h3 class="sub-heading">Earlier Probabilistic &amp; ML Projects</h3>
@@ -261,7 +246,7 @@
                     </div>
                     <div class="entry-stack">PyTorch, Pyro</div>
                     <ul class="entry-list">
-                        <li>Evaluated on 20,000+ documents, achieving approx. 5% higher topic coherence than ETM on 20
+                        <li>Evaluated on 20,000+ documents, achieving ~5% higher topic coherence than ETM on 20
                             Newsgroups (<strong>0.200 vs. 0.191</strong>, k=20).</li>
                     </ul>
                 </article>
@@ -329,7 +314,7 @@
                     </li>
                     <li>
                         <strong>Correlated Topic Model with Transformer Embeddings</strong>
-                        <span class="pub-meta"><strong>Chun-Wa Leung</strong>, Akihiko Takano, Takeshi Abekawa |
+                        <span class="pub-meta"><strong>Chun-Wa Leung</strong> |
                             Master's Thesis, The University of Tokyo, 2022 | <a
                                 href="https://drive.google.com/file/d/1RsSbOdjHszjITEGwOYC4jG5VNaAv7QwZ/view?usp=drive_link"
                                 target="_blank" rel="noopener noreferrer">View Thesis</a></span>
